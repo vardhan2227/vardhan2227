@@ -1,16 +1,19 @@
-## Hi there 👋
+### Sai Vardhan Reddy Muttumula
 
-<!--
-**vardhan2227/vardhan2227** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning and data-focused developer. I build models that turn real-world data into decisions, and the apps that make the results usable.
 
-Here are some ideas to get you started:
+**Focus:** machine learning · data analysis · predictive modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** Python (scikit-learn, pandas, NumPy) and R (Shiny)
+
+---
+
+**Selected projects**
+
+- **Chronic Kidney Disease prediction** — 98.49% accuracy with Random Forest (LASSO + SMOTE)
+- **Cricket captaincy analysis** — machine learning over historical ODI data to rank captains
+- **Student–Mentor–Employer app** — R Shiny platform connecting the three
+
+More in the pinned repositories below.
+
+**Reach me:** svardhan081@gmail.com
